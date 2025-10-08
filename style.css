@@ -1,4 +1,4 @@
-/* Reset & basic */
+/* ======= Reset & Base ======= */
 * {
   margin: 0;
   padding: 0;
@@ -11,31 +11,30 @@ body {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  height: 100vh;
-  width: 100vw;
+  min-height: 100vh;
   color: #fff;
+  font-family: "Segoe UI", sans-serif;
   display: flex;
   flex-direction: column;
   align-items: center;
-  font-family: "Segoe UI", sans-serif;
 }
 
-/* Header */
+/* ======= Header ======= */
 .header {
   width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   background: transparent;
-  padding: 30px 20px;
+  padding: 20px;
   text-align: center;
 }
 
 .logo {
-  font-size: 120px;
+  font-size: 60px;
   font-weight: 800;
   color: red;
-  margin-bottom: 90px;
+  margin-bottom: 20px;
   text-shadow: 0 0 9px black, 0 0 15px #a46cff;
 }
 
@@ -43,65 +42,40 @@ body {
   color: #7c3aed;
 }
 
-/* Menu */
 .menu {
   display: flex;
   align-items: center;
-  gap: 60px;
+  gap: 50px;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
-.theme-btn, .login-btn, .register-btn, .lang{
-  font-size: 30px;
-  padding: 15px 25px;
+.theme-btn, .login-btn, .register-btn, .lang {
+  font-size: 16px;
+  padding: 8px 16px;
   border: none;
-  border-radius: 50px;
+  border-radius: 30px;
   background: linear-gradient(90deg, #8b5cf6, #7c3aed);
   color: white;
   cursor: pointer;
 }
 
-.theme-btn.clicked {
-  transform: scale(0.9);
-}
-
-.theme-btn:hover, .login-btn:hover, .register-btn:hover {
-  opacity: 0.8;
-}
-
-/* Hamburger */
-.hamburger {
-  width: 50px;
-  height: 50px;
-  background: #7c3aed;
-  border-radius: 10px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  cursor: pointer;
-}
-
-.hamburger div {
-  font-size: 22px;
-  color: #fff;
-}
-
-/* Hero */
+/* ======= Hero Section ======= */
 .hero {
   text-align: center;
-  margin-top: 150px;
-  max-width: 950px;
+  margin-top: 60px;
+  max-width: 900px;
   padding: 0 20px;
 }
 
 .tagline {
   color: #c08aff;
-  font-size: 50px;
-  margin-bottom: 18px;
+  font-size: 22px;
+  margin-bottom: 10px;
 }
 
 .hero h1 {
-  font-size: 120px;
+  font-size: 45px;
   font-weight: 800;
   color: white;
 }
@@ -112,30 +86,29 @@ body {
 }
 
 .desc {
-  color: rebeccapurple;
-  margin-top: 75px;
-  font-size: 45px;
-  line-height: 2;
+  color: #ddd;
+  margin-top: 25px;
+  font-size: 18px;
+  line-height: 1.6;
 }
 
-/* Buttons */
 .buttons {
-  margin-top: 50px;
+  margin-top: 30px;
   display: flex;
   justify-content: center;
-  gap: 50px;
+  gap: 15px;
 }
 
 .big {
-  font-size: 60px;
-  padding: 10px 35px;
+  font-size: 18px;
+  padding: 10px 25px;
 }
 
 .contact-btn {
   background: transparent;
   border: 1.5px solid #b279ff;
   color: #b279ff;
-  border-radius: 50px;
+  border-radius: 30px;
 }
 
 .contact-btn:hover {
@@ -143,7 +116,7 @@ body {
   color: #fff;
 }
 
-/* Dark Mode */
+/* ======= Dark Mode ======= */
 body.dark-mode {
   background: linear-gradient(135deg, #ffffff, #d7d7d7);
   color: #000;
@@ -154,14 +127,9 @@ body.dark-mode .logo {
   text-shadow: none;
 }
 
-body.dark-mode .logo span {
-  color: #000;
-}
-
 body.dark-mode .login-btn,
 body.dark-mode .register-btn {
   background: linear-gradient(90deg, #9b5cff, #7c3aed);
-  color: #fff;
 }
 
 body.dark-mode .contact-btn {
@@ -174,7 +142,27 @@ body.dark-mode .contact-btn:hover {
   color: #fff;
 }
 
-body.dark-mode .theme-btn {
-  background: black;
-  color: white;
+/* ======= Responsive ======= */
+@media (max-width: 768px) {
+  .logo {
+    font-size: 45px;
+  }
+
+  .hero h1 {
+    font-size: 35px;
+  }
+
+  .desc {
+    font-size: 16px;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .theme-btn, .login-btn, .register-btn, .lang {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
 }
